@@ -27,8 +27,8 @@ For the step-by-step walkthrough (and the desktop / CLI alternatives), see [Conv
 | [Part override demo](https://cri-middleware.github.io/SSPlayerForWeb/examples/override/) | `@spritestudio/ssplayer-pixi` | Per-part color, visibility and cell changes on the Ringo sample while it plays - see [Changing a Character at Runtime](./runtime-changes.md). |
 | [PixiJS UI demo](https://cri-middleware.github.io/SSPlayerForWeb/examples/pixi/ui.html) | `@spritestudio/ssplayer-pixi-ui` | Two `@pixi/ui` buttons drawn by the Ringo sample - see [UI Integration](./ui-integration.md). |
 | [Motion blending demo](https://cri-middleware.github.io/SSPlayerForWeb/examples/pixi/blend.html) | `@spritestudio/ssplayer-pixi` | Crossfades, an additive overlay and a second track on one character - see [Motion Blending](./motion-blending.md). |
-| [RPG Maker MZ demo](https://cri-middleware.github.io/SSPlayerForWeb/examples/rmmz/) | `@spritestudio/ssplayer-rmmz` | A sample MZ project with SpriteStudio animations in correct Z-order. |
-| [TyranoScript demo](https://cri-middleware.github.io/SSPlayerForWeb/examples/tyranoscript/) | `@spritestudio/ssplayer-tyranoscript` | SpriteStudio animations in a TyranoScript visual novel, driven by `[ss_*]` tags. |
+| [RPG Maker MZ demo](https://cri-middleware.github.io/SSPlayerForWeb/examples/rmmz/) | `ssplayer-rmmz` | A sample MZ project with SpriteStudio animations in correct Z-order. |
+| [TyranoScript demo](https://cri-middleware.github.io/SSPlayerForWeb/examples/tyranoscript/) | `ssplayer-tyranoscript` | SpriteStudio animations in a TyranoScript visual novel, driven by `[ss_*]` tags. |
 
 ### [SpriteStudio Player for Flutter](../players/flutter.md)
 

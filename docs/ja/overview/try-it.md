@@ -25,8 +25,8 @@ SpriteStudio の変換と再生を、**インストール不要・設定なし**
 | [パーツ上書きデモ](https://cri-middleware.github.io/SSPlayerForWeb/examples/override/) | `@spritestudio/ssplayer-pixi` | Ringo のサンプルを再生したまま、パーツ単位でカラー・表示・セルを変えます。[実行時にキャラクターを変える](./runtime-changes.md) もご覧ください。 |
 | [PixiJS UI デモ](https://cri-middleware.github.io/SSPlayerForWeb/examples/pixi/ui.html) | `@spritestudio/ssplayer-pixi-ui` | Ringo のサンプルが描く `@pixi/ui` のボタンが 2 つ。[UI 統合](./ui-integration.md) もご覧ください。 |
 | [モーションブレンドデモ](https://cri-middleware.github.io/SSPlayerForWeb/examples/pixi/blend.html) | `@spritestudio/ssplayer-pixi` | 1 体のキャラクターでのクロスフェード、加算の重ね合わせ、2 本目のトラック。[モーションブレンド](./motion-blending.md) もご覧ください。 |
-| [RPG ツクール MZ デモ](https://cri-middleware.github.io/SSPlayerForWeb/examples/rmmz/) | `@spritestudio/ssplayer-rmmz` | SpriteStudio アニメを正しい Z 順で表示するサンプル MZ プロジェクト。 |
-| [TyranoScript デモ](https://cri-middleware.github.io/SSPlayerForWeb/examples/tyranoscript/) | `@spritestudio/ssplayer-tyranoscript` | TyranoScript のノベルゲームで、`[ss_*]` タグから SpriteStudio アニメを再生。 |
+| [RPG ツクール MZ デモ](https://cri-middleware.github.io/SSPlayerForWeb/examples/rmmz/) | `ssplayer-rmmz` | SpriteStudio アニメを正しい Z 順で表示するサンプル MZ プロジェクト。 |
+| [TyranoScript デモ](https://cri-middleware.github.io/SSPlayerForWeb/examples/tyranoscript/) | `ssplayer-tyranoscript` | TyranoScript のノベルゲームで、`[ss_*]` タグから SpriteStudio アニメを再生。 |
 
 ### [SpriteStudio Player for Flutter](../players/flutter.md)
 
