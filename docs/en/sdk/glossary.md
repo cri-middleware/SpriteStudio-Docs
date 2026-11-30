@@ -11,6 +11,7 @@ the SDK produces and plays back.
 | **Project** (`.sspj`) | The SpriteStudio project file. It references everything else - animation packs, cellmaps, effects, sounds - and is read at conversion time to resolve those references. It is *not* stored in the converted asset. |
 | **Animation pack** (`.ssae`) | A set of **parts** plus the **animations** that drive them. Also the **unit of conversion**: one `.ssae` becomes one `.ssab`. |
 | **Animation** | One timeline inside an animation pack (e.g. `walk`, `attack`). Selected by name at playback time. |
+| **Label** | A name put on one frame of an animation's timeline. Players use labels to name the frames a playback section starts and ends on, and UI components such as buttons use them to find the section for each state. |
 | **Part** | One node in the animation's hierarchy - a sprite, a bone, a mask, and so on. Parts form a parent/child tree; transforms and color/opacity inherit down it. |
 | **Cell** | A rectangular region of a texture - the image a part draws. |
 | **Cellmap** (`.ssce`) | A texture plus the cells defined on it. Parts reference cells through their cellmap. |
