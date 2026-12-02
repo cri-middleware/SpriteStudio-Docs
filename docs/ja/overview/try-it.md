@@ -28,6 +28,12 @@ SpriteStudio の変換と再生を、**インストール不要・設定なし**
 | [RPG ツクール MZ デモ](https://cri-middleware.github.io/SSPlayerForWeb/examples/rmmz/) | `ssplayer-rmmz` | SpriteStudio アニメを正しい Z 順で表示するサンプル MZ プロジェクト。 |
 | [TyranoScript デモ](https://cri-middleware.github.io/SSPlayerForWeb/examples/tyranoscript/) | `ssplayer-tyranoscript` | TyranoScript のノベルゲームで、`[ss_*]` タグから SpriteStudio アニメを再生。 |
 
+### [SpriteStudio Player for Godot](../players/godot.md)
+
+| デモ | 内容 |
+|---|---|
+| [Godot デモ](https://cri-middleware.github.io/SSPlayerForGodot/demo/) | Ringo のサンプルを、Godot の Web 書き出しで `SpriteStudioPlayer2D` ノードが再生。 |
+
 ### [SpriteStudio Player for Flutter](../players/flutter.md)
 
 | デモ | パッケージ | 内容 |
