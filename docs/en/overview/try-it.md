@@ -30,6 +30,12 @@ For the step-by-step walkthrough (and the desktop / CLI alternatives), see [Conv
 | [RPG Maker MZ demo](https://cri-middleware.github.io/SSPlayerForWeb/examples/rmmz/) | `ssplayer-rmmz` | A sample MZ project with SpriteStudio animations in correct Z-order. |
 | [TyranoScript demo](https://cri-middleware.github.io/SSPlayerForWeb/examples/tyranoscript/) | `ssplayer-tyranoscript` | SpriteStudio animations in a TyranoScript visual novel, driven by `[ss_*]` tags. |
 
+### [SpriteStudio Player for Godot](../players/godot.md)
+
+| Demo | What it shows |
+|---|---|
+| [Godot demo](https://cri-middleware.github.io/SSPlayerForGodot/demo/) | The Ringo sample played by a `SpriteStudioPlayer2D` node in Godot's Web export. |
+
 ### [SpriteStudio Player for Flutter](../players/flutter.md)
 
 | Demo | Package | What it shows |
