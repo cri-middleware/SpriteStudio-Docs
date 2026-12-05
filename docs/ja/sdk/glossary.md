@@ -2,7 +2,7 @@
 
 このポータル、SDK、および各 Player のドキュメントで共通して使う用語をまとめます。パイプラインのどちら側の言葉かで分類しています - SpriteStudio で制作するもの、SDK が生成・再生するもの。
 
-## 🎨 制作 - SpriteStudio 側
+## 🎨 制作 - SpriteStudio 側 { #-制作---spritestudio-側 }
 
 | 用語 | 内容 |
 |---|---|
