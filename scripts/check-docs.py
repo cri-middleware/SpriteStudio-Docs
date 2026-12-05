@@ -36,6 +36,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 APP = os.path.basename(__file__)
 LOCALES = {"en": "mkdocs.yml", "ja": "mkdocs.ja.yml"}
 SDK = "SpriteStudio-SDK"
+SEARCH_CONSOLE_TOKEN = "google5fc2dc500b4e4e00.html"
 
 failures = 0
 
@@ -199,7 +200,7 @@ def redirect_maps(config):
 # --- checks -----------------------------------------------------------------
 
 def check_locale_files():
-    en, ja = locale_pages("en"), locale_pages("ja")
+    en, ja = locale_pages("en") - {SEARCH_CONSOLE_TOKEN}, locale_pages("ja")
     problems = [f"docs/en/{p} has no docs/ja/{p}" for p in sorted(en - ja)]
     problems += [f"docs/ja/{p} has no docs/en/{p}" for p in sorted(ja - en)]
     report("locale files", problems, f"{len(en)} files, the same in docs/en and docs/ja")
