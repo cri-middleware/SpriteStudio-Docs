@@ -45,6 +45,7 @@ These are the part types as SpriteStudio names them; in the `.ssab` schema each 
 
 | Term | What it is |
 |---|---|
+| **SpriteStudio Player for &lt;Engine&gt;** | A player's product name, shortened to `SSPlayerFor<Engine>` for its repository ("SS" stands for SpriteStudio). Package and type names differ per player - see each player's page. |
 | **`.ssab`** (SpriteStudio Anime Binary) | The converted, play-ready asset: one animation pack in a compact FlatBuffers binary. See the [Format Specification](./format-spec.md). |
 | **`.ssqb`** | The converted sequence binary, the `.ssqe` counterpart of `.ssab`. |
 | **`libsspj`** | The authoring-side parser: reads `.sspj` projects and the `ss*e` files they reference. |
