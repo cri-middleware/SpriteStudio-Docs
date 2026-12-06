@@ -43,6 +43,7 @@
 
 | 用語 | 内容 |
 |---|---|
+| **SpriteStudio Player for &lt;Engine&gt;** | Player の製品名。リポジトリ名では `SSPlayerFor<Engine>` と縮めます（「SS」は SpriteStudio の略）。パッケージ名と型名は Player ごとに違うので、各 Player のページを参照。 |
 | **`.ssab`**（SpriteStudio Anime Binary） | 変換済みで即再生できるアセット。アニメーションパック 1 つ分をコンパクトな FlatBuffers バイナリにしたもの。[フォーマット仕様](./format-spec.md) を参照。 |
 | **`.ssqb`** | 変換済みのシーケンスバイナリ。`.ssqe` に対する `.ssab` 相当のもの。 |
 | **`libsspj`** | 制作データ側のパーサー。`.sspj` プロジェクトと、そこから参照される `ss*e` ファイルを読み取ります。 |
