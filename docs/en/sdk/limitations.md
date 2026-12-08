@@ -121,6 +121,20 @@ The **UV animation attributes** and **cells rotated inside their cellmap** do no
 9-slice parts. The grid is built from the cell rectangle alone, matching what the authoring tool
 does.
 
+### An animation sorted by Z position draws in priority order
+
+In an animation whose **Parts Sort Mode** is **By Z Position**, SpriteStudio orders the parts by
+their Z position. The `.ssab` does not carry this setting, and every player orders parts by **draw
+priority**, so such an animation draws in a different order than in SpriteStudio.
+
+**What to do:** set **Parts Sort Mode** to **By Priority** in SpriteStudio and set the priorities.
+
+### Soft masks draw with a hard edge
+
+A **Soft Mask** fades the masked area along the mask's alpha. The `.ssab` does not carry this
+setting either, and the players treat a soft mask as an ordinary mask: the edge is cut at the mask
+threshold and comes out hard.
+
 ## 📦 Shipping & loading
 
 ### A `.ssab` whose schema version differs from the runtime does not load { #schema-version }
