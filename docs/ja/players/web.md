@@ -37,13 +37,13 @@ description: "WebGL・PixiJS・RPG ツクール MZ・TyranoScript・ティラノ
 | `.sspj` -> `.ssab` を変換する | **`ssconverter-web`** - SpriteStudio Player for Web のサイトでホストされるブラウザツール。npm パッケージではありません |
 | 変換機能を自作アプリ / サービスに組み込む | **`@spritestudio/ssconverter-core`** |
 
-**ゲームエンジン統合** - npm のパッケージではなくプラグインです。どれも、そのプラグインの GitHub Release の **Assets** にあるファイルです。
+**ゲームエンジン統合** - npm のパッケージではなくプラグインです。ダウンロードのリンクは、それぞれの案内ページにあります。
 
-| あなたの環境 | ダウンロード |
+| あなたの環境 | プラグイン |
 |---|---|
-| RPG ツクール MZ | [`ssplayer-rmmz` の Release](https://github.com/cri-middleware/SSPlayerForWeb/releases?q=ssplayer-rmmz&expanded=true) の **`ssplayer-rmmz-plugin-<version>.zip`** |
-| TyranoScript - シナリオに `[ss_*]` タグを自分で書く | [`ssplayer-tyranoscript` の Release](https://github.com/cri-middleware/SSPlayerForWeb/releases?q=ssplayer-tyranoscript&expanded=true) の **`ssplayer-tyranoscript-plugin-<version>.zip`** |
-| ティラノビルダー - コンポーネントパレットから配置、シナリオコード不要 | [`ssplayer-tyranobuilder` の Release](https://github.com/cri-middleware/SSPlayerForWeb/releases?q=ssplayer-tyranobuilder&expanded=true) の **`ssplayer.tbp`** |
+| RPG ツクール MZ | **`ssplayer-rmmz`** - [ダウンロードと導入](https://cri-middleware.github.io/SSPlayerForWeb/ja/usage/rmmz) |
+| TyranoScript - シナリオに `[ss_*]` タグを自分で書く | **`ssplayer-tyranoscript`** - [ダウンロードと導入](https://cri-middleware.github.io/SSPlayerForWeb/ja/usage/tyrano) |
+| ティラノビルダー - コンポーネントパレットから配置、シナリオコード不要 | **`ssplayer-tyranobuilder`**（`ssplayer.tbp`） - [ダウンロードと導入](https://cri-middleware.github.io/SSPlayerForWeb/ja/usage/tyranobuilder) |
 
 MZ とティラノビルダーのプラグインは `.sspj` を自分で変換する（手順 2）ので、MZ やティラノビルダーのプロジェクトでは、上の変換の表から選ぶ必要はありません。ティラノビルダーのプロジェクトに必要なのは `ssplayer.tbp` だけです。TyranoScript 用プラグインの中身も入っています。
 

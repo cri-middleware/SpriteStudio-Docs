@@ -43,8 +43,10 @@ engine's Body to the shared Brain.
   **[Player API Conventions](https://github.com/cri-middleware/SpriteStudio-SDK/blob/HEAD/libs/ssruntime/docs/20_design/30_api_conventions.md)** first - both shape your
   player's design.
 - Get the libraries from the SDK's [Releases](https://github.com/cri-middleware/SpriteStudio-SDK/releases):
-  `spritestudio-sdk-static-libs.zip` or `spritestudio-sdk-dynamic-libs.zip` (`libssruntime`,
-  `libssconverter`, the C headers and the C# bindings) and `spritestudio-sdk-web-libs.zip` for the
+  [`spritestudio-sdk-static-libs.zip`](https://github.com/cri-middleware/SpriteStudio-SDK/releases/latest/download/spritestudio-sdk-static-libs.zip) or
+  [`spritestudio-sdk-dynamic-libs.zip`](https://github.com/cri-middleware/SpriteStudio-SDK/releases/latest/download/spritestudio-sdk-dynamic-libs.zip) (`libssruntime`,
+  `libssconverter`, the C headers and the C# bindings) and
+  [`spritestudio-sdk-web-libs.zip`](https://github.com/cri-middleware/SpriteStudio-SDK/releases/latest/download/spritestudio-sdk-web-libs.zip) for the
   browser. The Rust API is in the
   [rustdoc](https://cri-middleware.github.io/SpriteStudio-SDK/api/ssruntime/index.html).
 - Source & issues: [SpriteStudio-SDK](https://github.com/cri-middleware/SpriteStudio-SDK).

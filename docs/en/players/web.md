@@ -51,14 +51,14 @@ The steps, with the folders they use, are in each package's README, linked from 
 | Converting `.sspj` -> `.ssab` | **`ssconverter-web`** - a browser tool hosted on the SpriteStudio Player for Web site; not an npm package |
 | Embedding conversion in your own app / service | **`@spritestudio/ssconverter-core`** |
 
-**Game-engine integrations** - plugins rather than npm packages: each is a file under **Assets**
-on that plugin's GitHub Release.
+**Game-engine integrations** - plugins rather than npm packages. Each plugin's guide has its
+download link.
 
-| Your environment | Download |
+| Your environment | Plugin |
 |---|---|
-| RPG Maker MZ | **`ssplayer-rmmz-plugin-<version>.zip`** from the [`ssplayer-rmmz` Release](https://github.com/cri-middleware/SSPlayerForWeb/releases?q=ssplayer-rmmz&expanded=true) |
-| TyranoScript - writing `[ss_*]` tags in a scenario yourself | **`ssplayer-tyranoscript-plugin-<version>.zip`** from the [`ssplayer-tyranoscript` Release](https://github.com/cri-middleware/SSPlayerForWeb/releases?q=ssplayer-tyranoscript&expanded=true) |
-| TyranoBuilder - placing animations from the component palette, no scenario code | **`ssplayer.tbp`** from the [`ssplayer-tyranobuilder` Release](https://github.com/cri-middleware/SSPlayerForWeb/releases?q=ssplayer-tyranobuilder&expanded=true) |
+| RPG Maker MZ | **`ssplayer-rmmz`** - [download and install](https://cri-middleware.github.io/SSPlayerForWeb/usage/rmmz) |
+| TyranoScript - writing `[ss_*]` tags in a scenario yourself | **`ssplayer-tyranoscript`** - [download and install](https://cri-middleware.github.io/SSPlayerForWeb/usage/tyrano) |
+| TyranoBuilder - placing animations from the component palette, no scenario code | **`ssplayer-tyranobuilder`** (`ssplayer.tbp`) - [download and install](https://cri-middleware.github.io/SSPlayerForWeb/usage/tyranobuilder) |
 
 The MZ and TyranoBuilder plugins convert `.sspj` themselves (step 2), so an MZ or TyranoBuilder
 project needs neither of the conversion rows above. `ssplayer.tbp` is the only download a TyranoBuilder

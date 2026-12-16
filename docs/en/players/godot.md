@@ -10,10 +10,10 @@ Renders SpriteStudio animations natively in the **Godot Engine**, backed by `lib
 > Copy the add-on in, drag your `.sspj` onto the editor, add a node and assign the asset.
 > GDScript control is available; nothing above needs it.
 
-**1. What you install** - `ssplayer-godot-extension-<Godot version>.zip` from the
-[latest Release](https://github.com/cri-middleware/SSPlayerForGodot/releases/latest)'s Assets; its `addons`
-folder goes into your Godot project root, with no engine rebuild (a custom module built into Godot
-itself is the other form, from source).
+**1. What you install** - [`ssplayer-godot-extension-4.7.zip`](https://github.com/cri-middleware/SSPlayerForGodot/releases/latest/download/ssplayer-godot-extension-4.7.zip),
+from the latest Release; the version in its name is the oldest Godot it runs on. Its `addons` folder
+goes into your Godot project root, with no engine rebuild (a custom module built into Godot itself is
+the other form, from source).
 
 **2. `.sspj` -> `.ssab`** - drag the `.sspj` from your file manager onto the add-on's **SS Importer**
 dock, which converts it inside the project, so there is no separate tool to install.
