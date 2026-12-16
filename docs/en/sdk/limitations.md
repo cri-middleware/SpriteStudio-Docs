@@ -14,10 +14,12 @@ is specific to it - for those differences see [Player Differences](../overview/p
 
 ### `independent = true` parts do not reverse or seek correctly
 
-An Instance or Effect part authored with `independent = true` runs on its **own real-time clock**,
-detached from the parent timeline. The parent's **reverse playback** and **seeking** therefore
-break it - a real-time clock cannot run backwards, and there is no single correct "elapsed time"
-for an arbitrary past frame. Forward playback, including forward frame skips, is correct.
+An Instance or Effect part authored with `independent = true` runs on its **own clock**, detached
+from the parent timeline. That clock advances only while the parent plays: when the parent is
+paused, stopped or finished, the child holds where it is. The parent's **reverse playback** and
+**seeking** break such a part - its clock cannot run backwards, and there is no single correct
+"elapsed time" for an arbitrary past frame. Forward playback, including forward frame skips, is
+correct.
 
 **What to do:** prefer authoring without `independent = true` for animations you may play in
 reverse or seek. If you must use it, tell your users that those children are only correct during
@@ -30,6 +32,14 @@ Jumping the playhead directly (setting the frame) emits only the **destination f
 
 **What to do:** if you need every intermediate event, advance the animation step by step
 (repeated `update()`) instead of jumping.
+
+### Events inside an Instance part's child animation are not reported
+
+Only the events of the **animation you play** are reported. `UserData` / `Signal` / `Audio` keys
+placed in the child animation of an Instance part, at any depth, are not, so a sound keyed there
+plays in SpriteStudio and is silent in a player.
+
+**What to do:** place the keys you need in the parent animation.
 
 ### Audio never plays in reverse
 
