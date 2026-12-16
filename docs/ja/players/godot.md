@@ -9,8 +9,9 @@ description: "Godot 4 で SpriteStudio のアニメーションを再生する�
 > [!TIP] エディタで始まる - 最初のフレームまでコードは不要
 > アドオンをコピーし、`.sspj` をエディタにドラッグし、ノードを置いてアセットを割り当てるだけです。GDScript からの制御も可能ですが、ここまでには必要ありません。
 
-**1. 何を入れるか** -
-[最新の Release](https://github.com/cri-middleware/SSPlayerForGodot/releases/latest) の Assets にある `ssplayer-godot-extension-<Godot のバージョン>.zip` を取り、中の `addons` フォルダを Godot プロジェクトのルートにコピーします。エンジンの再ビルドは不要です（もう 1 つの形態は、ソースから Godot 本体に組み込むカスタムモジュールです）。
+**1. 何を入れるか** - 最新の Release の
+[`ssplayer-godot-extension-4.7.zip`](https://github.com/cri-middleware/SSPlayerForGodot/releases/latest/download/ssplayer-godot-extension-4.7.zip)
+を取得します（名前に入っているのは、対応する Godot の最も古いバージョンです）。中の `addons` フォルダを Godot プロジェクトのルートにコピーします。エンジンの再ビルドは不要です（もう 1 つの形態は、ソースから Godot 本体に組み込むカスタムモジュールです）。
 
 **2. `.sspj` -> `.ssab`** - `.sspj` をファイルマネージャーから、アドオンの **SS Importer** ドックへドラッグ&ドロップします。プロジェクトの中で変換されるため、別途ツールを入れる必要はありません。
 
