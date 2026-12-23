@@ -1,3 +1,7 @@
+---
+description: "SpriteStudio-SDK のバイナリ形式 .ssab・.ssqb と、ランタイムのインターフェース FrameData の概要。正式なスキーマへのリンク付き。SpriteStudio は、手持ちのイラストにボーン・メッシュ・エフェクトを付けて動かす 2D アニメーションツールです。"
+---
+
 # 📦 フォーマット仕様
 
 SDK は 2 つのバイナリ形式（いずれも **FlatBuffers** ベース）と、ランタイムの FFI

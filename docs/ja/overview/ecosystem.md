@@ -1,3 +1,7 @@
+---
+description: "SpriteStudio のプロジェクト、SpriteStudio-SDK、公式 Player の関係。変換から再生まで、共通のコアでどうつながるか。SpriteStudio は、手持ちのイラストにボーン・メッシュ・エフェクトを付けて動かす 2D アニメーションツールです。"
+---
+
 # 🌐 エコシステム
 
 すべての公式 Player は、共通の Rust コア **SpriteStudio-SDK** を共有しています。SpriteStudio プロジェクト（`.sspj`）は一度だけコンパクトなランタイム形式へ変換され、対象エンジンを問わず `libssruntime` で再生されます。

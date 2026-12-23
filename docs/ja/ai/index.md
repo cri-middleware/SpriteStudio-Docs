@@ -1,3 +1,7 @@
+---
+description: "SpriteStudio のプラグインを Claude Code・Codex・GitHub Copilot CLI・Antigravity CLI に入れて、どの Player を使うかをアシスタントに教える。SpriteStudio は、手持ちのイラストにボーン・メッシュ・エフェクトを付けて動かす 2D アニメーションツールです。"
+---
+
 # 🔌 アシスタントに SpriteStudio を教えるプラグイン
 
 SpriteStudio のプラグインは、どんなプロジェクトに SpriteStudio が合うか、どの Player を使うかをコーディングアシスタントに教え、必要なページへ案内します。Player のパッケージを入れる前から効きます。パッケージを入れた後は、パッケージの中のドキュメントがインストールした版と一致します。その場所は [アシスタントに渡すドキュメント](docs.md) にあります。プラグインはこのサイトのリポジトリに追従します。使っているアシスタントに入れてください。

@@ -1,3 +1,7 @@
+---
+description: "The .ssab and .ssqb binary formats and the FrameData runtime interface of SpriteStudio-SDK, with links to the full schemas. SpriteStudio adds bones, mesh and effects to 2D illustrations."
+---
+
 # 📦 Format Specification
 
 The SDK uses two binary formats, both **FlatBuffers**-based, plus a runtime FFI interface.

@@ -1,3 +1,7 @@
+---
+description: "公式 Player が無いエンジンに SpriteStudio Player を実装する。SDK が計算すること、自分で書くこと、移植ガイドの案内。SpriteStudio は、手持ちのイラストにボーン・メッシュ・エフェクトを付けて動かす 2D アニメーションツールです。"
+---
+
 # 🔌 Player の移植
 
 公式 Player がまだ無いエンジンやプラットフォームで SpriteStudio アニメーションを動かしたい場合、**SpriteStudio-SDK には本格的な Player 移植ガイドが同梱**されています。`libssruntime`

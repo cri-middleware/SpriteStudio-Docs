@@ -1,3 +1,7 @@
+---
+description: "The limitations every official SpriteStudio player shares, in seeking, reverse playback, events, masks and text, and what to do instead. SpriteStudio adds bones, mesh and effects to 2D illustrations."
+---
+
 # ⚠️ Shared Limitations
 
 Everything on this page comes from the **shared core** (`libssruntime` / `libssab`), so it

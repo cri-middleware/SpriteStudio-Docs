@@ -1,3 +1,7 @@
+---
+description: "Convert a SpriteStudio project (.sspj) into the .ssab and .ssqb files the players load, inside the player or with a standalone tool. SpriteStudio adds bones, mesh and effects to 2D illustrations."
+---
+
 # 🔄 Converting Assets
 
 Before playback, a SpriteStudio project (`.sspj` + images) is converted once into the compact

@@ -1,3 +1,7 @@
+---
+description: "Change a SpriteStudio character while it plays: attach objects to parts, swap textures, and override a part's colour, cell or visibility. SpriteStudio adds bones, mesh and effects to 2D illustrations."
+---
+
 # 🧥 Changing a Character at Runtime
 
 A SpriteStudio animation is not a fixed clip. While it plays, your game or app can hang things off its

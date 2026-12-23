@@ -1,3 +1,7 @@
+---
+description: "Build a SpriteStudio player for an engine that has none yet: what the SDK computes, what you write, and a map of the porting guide. SpriteStudio adds bones, mesh and effects to 2D illustrations."
+---
+
 # 🔌 Porting a Player
 
 Want to run SpriteStudio animations on an engine or platform that doesn't have an

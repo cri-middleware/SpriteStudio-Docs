@@ -1,3 +1,7 @@
+---
+description: "Give an AI assistant the SpriteStudio documentation as Markdown: llms.txt on every site, and the docs inside each package. SpriteStudio adds bones, mesh and effects to 2D illustrations."
+---
+
 # 📚 Docs for Your Assistant
 
 Every official site publishes its documentation as Markdown too, so you can hand it to an AI assistant instead of pasting pages one by one. This page covers where the Markdown is, how to point an assistant at it, and how an assistant converts a project. To tell an assistant about SpriteStudio before you pick a player, install the [plugin](index.md).
