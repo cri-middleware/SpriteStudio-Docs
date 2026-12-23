@@ -1,3 +1,7 @@
+---
+description: "The terms used in SpriteStudio, its SDK and the official players: animation pack, cellmap, part types, labels and more. SpriteStudio adds bones, mesh and effects to 2D illustrations."
+---
+
 # 📖 Glossary
 
 The vocabulary shared by this portal, the SDK, and every player's documentation. Terms are

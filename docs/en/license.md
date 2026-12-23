@@ -1,3 +1,7 @@
+---
+description: "Where to find the license of SpriteStudio-SDK, each official player and SSConverter GUI. SpriteStudio adds bones, mesh and effects to 2D illustrations."
+---
+
 # ⚖️ License
 
 Each repository ships its own `LICENSE.md` and third-party notices. Refer to the license in

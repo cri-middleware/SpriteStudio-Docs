@@ -1,3 +1,7 @@
+---
+description: "Where to report a bug, ask a question or send a private inquiry about SpriteStudio-SDK and the official players. SpriteStudio adds bones, mesh and effects to 2D illustrations."
+---
+
 # 🤝 Support
 
 The SDK and every official player are separate repositories, so the first question is usually

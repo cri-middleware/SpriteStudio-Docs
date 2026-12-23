@@ -1,3 +1,7 @@
+---
+description: "What SpriteStudio-SDK does: convert a project, evaluate its animation, and hand any engine a plan that is ready to draw. SpriteStudio adds bones, mesh and effects to 2D illustrations."
+---
+
 # 💡 SDK Concepts
 
 **SpriteStudio-SDK** is a high-performance, **engine-agnostic** animation player SDK for

@@ -1,3 +1,7 @@
+---
+description: "What differs between the official SpriteStudio players: blend modes, platforms and rendering limits, player by player. SpriteStudio adds bones, mesh and effects to 2D illustrations."
+---
+
 # 🧩 Player Differences
 
 Every official player evaluates animations with the **same core**, so the *feature set* is shared

@@ -1,3 +1,7 @@
+---
+description: "How SpriteStudio projects, SpriteStudio-SDK and the official players fit together, from conversion to playback on one shared core. SpriteStudio adds bones, mesh and effects to 2D illustrations."
+---
+
 # 🌐 Ecosystem
 
 Every official player shares one Rust core, **SpriteStudio-SDK**. A SpriteStudio project

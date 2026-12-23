@@ -1,3 +1,7 @@
+---
+description: "Convert .sspj to .ssab in the browser, in a desktop app, or from the command line and CI, and how to choose between them. SpriteStudio adds bones, mesh and effects to 2D illustrations."
+---
+
 # 🧰 Converting with a Standalone Tool
 
 When your player doesn't convert for you (the table in [Converting Assets](./conversion.md) says

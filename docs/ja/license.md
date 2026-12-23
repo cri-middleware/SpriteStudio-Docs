@@ -1,3 +1,7 @@
+---
+description: "SpriteStudio-SDK、各公式 Player、SSConverter GUI のライセンスの在り処。SpriteStudio は、手持ちのイラストにボーン・メッシュ・エフェクトを付けて動かす 2D アニメーションツールです。"
+---
+
 # ⚖️ ライセンス
 
 各リポジトリはそれぞれ独自の `LICENSE.md` とサードパーティ表記を同梱しています。利用するリポジトリのライセンスを参照してください。

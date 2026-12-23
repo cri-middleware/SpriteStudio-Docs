@@ -1,3 +1,7 @@
+---
+description: "Install the SpriteStudio plugin in Claude Code, Codex, GitHub Copilot CLI or Antigravity CLI, so your coding assistant knows which player to use. SpriteStudio adds bones, mesh and effects to 2D illustrations."
+---
+
 # 🔌 A Plugin for Your Assistant
 
 The SpriteStudio plugin tells a coding assistant when SpriteStudio fits a project and which player to use, and sends it to the pages it needs. It works before any player package is installed; once one is, the documentation inside the package matches the installed version, and [Docs for Your Assistant](docs.md) says where it is. The plugin follows this site's repository. Install it in the assistant you use.
