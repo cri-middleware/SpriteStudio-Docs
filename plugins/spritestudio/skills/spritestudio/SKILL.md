@@ -26,9 +26,38 @@ the motion is the same in every engine, and each engine draws it with its own re
   [Converting Assets](https://cri-middleware.github.io/SpriteStudio-Docs/overview/conversion/)
   lists every way. The converter prints the animation names in each `.ssab`; use those names in
   code.
-- **The user needs a new animation:** you cannot draw it. An artist makes it in the SpriteStudio
-  editor. Until it exists, build and test with the
-  [sample data](https://www.webtech.co.jp/help/ja/spritestudio7/download/sample/).
+- **The user needs a new animation:** you cannot make it yourself. An artist makes it in the
+  SpriteStudio editor. Find the step they are at in [From artwork to app](#from-artwork-to-app);
+  a character in one flat image starts at step 2. Until the animation exists, build and test with
+  the [sample data](https://www.webtech.co.jp/help/ja/spritestudio7/download/sample/).
+
+## From artwork to app
+
+These are the steps for a character or UI built from moving parts. Other work, such as a particle
+effect, may start at step 5. When something is wrong, go back to the step that causes it instead
+of hiding it in app code, then redo the steps after it.
+
+| Step | Result | What you can do |
+|---|---|---|
+| 1. Draw the artwork | Layered PSD or images | Draft it, if you have an image tool |
+| 2. Split it into moving parts, and paint in what other parts hide | One layer or group per part | Propose the part list; draft the split, if you have a tool |
+| 3. Tidy names, groups and pivots | PSD ready to import | Check it |
+| 4. Import | Cell maps, images and parts | The user does this, with the PSD import for their SpriteStudio version |
+| 5. Rig, animate and preview in the editor | Saved project | The user does this. Say what to change, and offer to open the `.sspj` |
+| 6. Convert | `.ssab` | Use the player's own conversion if it has one, otherwise `ssconverter-cli`: [Converting Assets](https://cri-middleware.github.io/SpriteStudio-Docs/overview/conversion/) |
+| 7. Play in the engine | The app | Write the code, run it and look at the result |
+
+Ask before you send the user's artwork to an outside service.
+
+| What you see | Check first |
+|---|---|
+| A gap opens when a part moves | Step 5, the pivot and weights; then step 2, the hidden area |
+| A part is lost or shifts after new artwork is imported | Step 3: the part names, sizes and pivots |
+| The motion or timing is wrong | Step 5 |
+| An animation name is not found | Step 6, the names in the converted file; then step 5, whether it exists |
+| A change does not show, or artwork is cut in the wrong place | Step 6: convert again, and ship the images together with the `.ssab` |
+| Every player differs from the editor | [Shared Limitations](https://cri-middleware.github.io/SpriteStudio-Docs/sdk/limitations/) |
+| One engine differs from the others | [Player Differences](https://cri-middleware.github.io/SpriteStudio-Docs/overview/player-differences/) |
 
 ## Work well with SpriteStudio
 

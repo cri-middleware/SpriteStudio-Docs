@@ -49,8 +49,8 @@ repository, so `docs/*/players/` pages stay thin — a short description and lin
     `overview/conversion.md` how project files map onto conversion output, and `sdk/glossary.md` what each
     extension is.
 *   **The agent plugin (`plugins/spritestudio/`) restates no facts.** Its `SKILL.md` says when
-    SpriteStudio fits and links to the pages that say the rest, because an installed copy is not
-    rebuilt with the site; `scripts/check-docs.py` checks that those links land on a page. Neither its
+    SpriteStudio fits and which step from artwork to app a problem goes back to, and links to the
+    pages that say the rest, because an installed copy is not rebuilt with the site; `scripts/check-docs.py` checks that those links land on a page. Neither its
     `plugin.json` nor `.claude-plugin/marketplace.json` sets `version`: without one, users follow
     `main`, and with one they receive nothing until it changes. Codex and Copilot CLI read the
     `.claude-plugin/` manifests as they are, and Antigravity converts them when it installs the plugin
