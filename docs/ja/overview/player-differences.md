@@ -45,7 +45,7 @@ Player に委ねている機能）は [共通の制限事項](../sdk/limitations
 
 12 種のブレンドのうち**対応するのは `Mix`・`Mul`・`Add`・`Sub` の 4 種だけ**で、`Mulalpha` と `Mul2` は `Mul` として、残る 6 種は `Mix` として描かれます。プラグインは Godot のキャンバスアイテムへ直接描画するため、パーツが使えるのは `CanvasItemMaterial` が対応するモードに限られます。マスクは**エフェクトパーツをクリップしません**。
 
-GDExtension とカスタムモジュールの 2 形態で提供され、**Web 書き出し** には追加要件があります（GDExtension には `dlink_enabled` 有効のエンジンテンプレートが必要。カスタムモジュールでは不要）。また Web はシングルスレッド（`nothread`）動作のため、COOP/COEP ヘッダーは不要です。
+GDExtension とカスタムモジュールの 2 形態で提供され、GDExtension の **Web 書き出し** では、エクスポートプリセットの **Extensions Support** を ON にする必要があります（カスタムモジュールでは不要）。また Web はシングルスレッド（`nothread`）動作のため、COOP/COEP ヘッダーは不要です。
 
 ### Flutter
 

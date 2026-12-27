@@ -24,7 +24,7 @@ description: "1 体の SpriteStudio のキャラクターで、複数のアニ�
 | Player | 呼ぶもの | 詳細 |
 |---|---|---|
 | **[Unity](../players/unity.md)** | `SpriteStudioPlayer` と `SpriteStudioGraphic` のメソッド（どちらも同じ） | [ガイド](https://cri-middleware.github.io/SSPlayerForUnity/ja/workflow/motion_blending/) |
-| **[Web](../players/web.md)** | `ssplayer-pixi`・`ssplayer-webgl`・RPG ツクール MZ の `SSPlayer` のメソッド。MZ のプラグインコマンド **SSトラック設定**・**SSトラックフェード**・**SSトラック解除**。TyranoScript の `[ss_track]`・`[ss_track_fade]`・`[ss_track_clear]` タグと `[ss_play]` の `transition=` | [ガイド](https://cri-middleware.github.io/SSPlayerForWeb/ja/customize/motion-blending) |
+| **[Web](../players/web.md)** | `ssplayer-pixi`・`ssplayer-webgl` の `SSPlayer` のメソッド。RPG ツクール MZ のプラグインコマンド **SSトラック設定**・**SSトラックフェード**・**SSトラック解除**。TyranoScript の `[ss_track]`・`[ss_track_fade]`・`[ss_track_clear]` タグと `[ss_play]` の `transition=` | [ガイド](https://cri-middleware.github.io/SSPlayerForWeb/ja/customize/motion-blending) |
 | **[Godot](../players/godot.md)** | `SpriteStudioPlayer2D` のメソッド | [ガイド](https://cri-middleware.github.io/SSPlayerForGodot/ja/workflow/motion_blending/) |
 | **[Flutter](../players/flutter.md)** | `SpriteStudioPlayer` のメソッド | [ガイド](https://cri-middleware.github.io/SSPlayerForFlutter/ja/guide/motion-blending/) |
 | **[Ren'Py](../players/renpy.md)** | `ss_crossfade`・`ss_set_track_animation` などの `ss_*` のトラック操作 | [ガイド](https://cri-middleware.github.io/SSPlayerForRenPy/ja/usage/#mixing-animations) |

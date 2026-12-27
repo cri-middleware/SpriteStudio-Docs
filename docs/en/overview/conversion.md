@@ -1,5 +1,5 @@
 ---
-description: "Convert a SpriteStudio project (.sspj) into the .ssab and .ssqb files the players load, inside the player or with a standalone tool. SpriteStudio adds bones, mesh and effects to 2D illustrations."
+description: "Convert a SpriteStudio project (.sspj) into the .ssab files the players play, inside the player or with a standalone tool. SpriteStudio adds bones, mesh and effects to 2D illustrations."
 ---
 
 # 🔄 Converting Assets
@@ -11,6 +11,10 @@ your engine and workflow.
 
 The input is a project authored in **SpriteStudio 7.6 or later**: the `.ssab` / `.ssqb` formats
 are defined against that version, and conversion does not upgrade an older project to it.
+
+A project that uses the deprecated per-part **Inheritance Settings** fails to convert, with an error
+that names the parts. In SpriteStudio, run **Convert Deprecated Features To Ver.6 Compatible.** from
+the **Project** menu, then convert again.
 
 > [!TIP] No SpriteStudio project of your own yet?
 > CRI Middleware publishes free
@@ -46,8 +50,9 @@ Each player's own docs walk through its workflow - see
 
 ## 📦 What you get
 
-Both paths emit `.ssab` (animation) / `.ssqb` (sequence) plus the referenced textures, which
-`libssruntime` then plays back. See [SDK Concepts](../sdk/concepts.md) for the pipeline and the
+Both paths emit `.ssab` (animation) / `.ssqb` (sequence) plus the referenced textures.
+`libssruntime` plays the `.ssab`; [sequences are not played yet](../sdk/limitations.md#sequences).
+See [SDK Concepts](../sdk/concepts.md) for the pipeline and the
 [Format Specification](../sdk/format-spec.md) for on-disk details.
 
 Conversion runs one way only: `.ssab` is a playback format, and there is no route back to

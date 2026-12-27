@@ -64,8 +64,8 @@ and `Mul2` draw as `Mul`, and the other six fall back to `Mix`: the plugin draws
 Godot canvas item, so a part is limited to the modes a `CanvasItemMaterial` maps onto. Masks
 **do not clip Effect parts**.
 
-Ships as GDExtension **or** custom module; the **Web export** has extra requirements (a
-`dlink_enabled` engine template for GDExtension - the custom module needs none) and is
+Ships as GDExtension **or** custom module; the **Web export** needs **Extensions Support** turned
+on in the export preset for GDExtension (the custom module does not need it) and is
 single-threaded (`nothread`), which is why it needs no COOP/COEP headers.
 
 ### Flutter
