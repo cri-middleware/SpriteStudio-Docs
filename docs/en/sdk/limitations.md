@@ -105,8 +105,8 @@ because they need the host engine:
 
 ### Text parts do not mask, kern, or reach above U+FFFF
 
-- A text part authored as a **mask** is left out of the draw plan: it draws nothing and does not
-  work as a mask either.
+- A text part set as a **mask** stops the conversion with an error that names the part. Use a
+  shape or Mask part as the mask instead.
 - **Kerning** is not stored in the `.ssab`.
 - Bitmap-font glyphs are looked up by a 16-bit character code, so **characters above U+FFFF**
   are not supported.
@@ -126,6 +126,14 @@ Both keep their place in the draw order, so an animation that uses them plays wi
 missing rather than failing.
 
 **What to do:** replace them with ordinary parts at authoring time for anything you ship today.
+
+### Sequences are not played by any player yet { #sequences }
+
+Conversion writes a project's sequences (`.ssqe`) to a `.ssqb`, but neither the runtime nor any
+official player steps through one yet.
+
+**What to do:** play the animations in turn from your own code: give each a finite loop count, and
+start the next when it finishes.
 
 ## 🖌️ Rendering constraints
 

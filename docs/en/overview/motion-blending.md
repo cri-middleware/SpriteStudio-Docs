@@ -37,7 +37,7 @@ lists them.
 | Player | What you call | Details |
 |---|---|---|
 | **[Unity](../players/unity.md)** | Methods on `SpriteStudioPlayer` and `SpriteStudioGraphic`, the same on both | [Guide](https://cri-middleware.github.io/SSPlayerForUnity/workflow/motion_blending/) |
-| **[Web](../players/web.md)** | Methods on `SSPlayer` in `ssplayer-pixi`, `ssplayer-webgl` and RPG Maker MZ; MZ's **Set SS Track** / **Fade SS Track** / **Clear SS Track** commands; TyranoScript's `[ss_track]` / `[ss_track_fade]` / `[ss_track_clear]` tags and `transition=` on `[ss_play]` | [Guide](https://cri-middleware.github.io/SSPlayerForWeb/customize/motion-blending) |
+| **[Web](../players/web.md)** | Methods on `SSPlayer` in `ssplayer-pixi` and `ssplayer-webgl`; RPG Maker MZ's **Set SS Track** / **Fade SS Track** / **Clear SS Track** commands; TyranoScript's `[ss_track]` / `[ss_track_fade]` / `[ss_track_clear]` tags and `transition=` on `[ss_play]` | [Guide](https://cri-middleware.github.io/SSPlayerForWeb/customize/motion-blending) |
 | **[Godot](../players/godot.md)** | Methods on `SpriteStudioPlayer2D` | [Guide](https://cri-middleware.github.io/SSPlayerForGodot/workflow/motion_blending/) |
 | **[Flutter](../players/flutter.md)** | Methods on `SpriteStudioPlayer` | [Guide](https://cri-middleware.github.io/SSPlayerForFlutter/guide/motion-blending/) |
 | **[Ren'Py](../players/renpy.md)** | `ss_crossfade`, `ss_set_track_animation` and the other `ss_*` track calls | [Guide](https://cri-middleware.github.io/SSPlayerForRenPy/usage/#mixing-animations) |

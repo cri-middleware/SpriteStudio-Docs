@@ -1,5 +1,5 @@
 ---
-description: "SpriteStudio のプロジェクト（.sspj）を、Player が読む .ssab・.ssqb に変換する。Player に任せる方法と、スタンドアロンツールを使う方法がある。SpriteStudio は、手持ちのイラストにボーン・メッシュ・エフェクトを付けて動かす 2D アニメーションツールです。"
+description: "SpriteStudio のプロジェクト（.sspj）を、Player が再生する .ssab に変換する。Player に任せる方法と、スタンドアロンツールを使う方法がある。SpriteStudio は、手持ちのイラストにボーン・メッシュ・エフェクトを付けて動かす 2D アニメーションツールです。"
 ---
 
 # 🔄 アセットの変換
@@ -8,6 +8,8 @@ description: "SpriteStudio のプロジェクト（.sspj）を、Player が読�
 [SpriteStudio-SDK](../sdk/concepts.md) の**同じ `libssconverter`** であり、**出力も同一**です。エンジンやワークフローに合った方法を選んでください。
 
 入力は **SpriteStudio 7.6 以上**で作成したプロジェクトです。`.ssab` / `.ssqb` の形式がその版に対して定義されているためで、変換が古い版のプロジェクトを新しい版へ更新することはありません。
+
+非推奨になった**パーツごとの継承設定**を使っているプロジェクトは、変換がエラーになります（エラーにパーツ名が出ます）。SpriteStudio の **Project** メニューの**非推奨機能をVer.6互換に変換する**を実行してから、変換し直してください。
 
 > [!TIP] 手元に SpriteStudio プロジェクトがない場合
 > CRI Middleware が無償の
@@ -35,7 +37,7 @@ RPG ツクール MZ・ティラノビルダー・Flutter・Ren'Py では、ソ�
 
 ## 📦 生成されるもの
 
-どちらの経路でも `.ssab`（アニメーション）／`.ssqb`（シーケンス）と参照テクスチャが出力され、`libssruntime` がそれを再生します。パイプラインは [SDK コンセプト](../sdk/concepts.md)、ディスク上の詳細は [フォーマット仕様](../sdk/format-spec.md) を参照してください。
+どちらの経路でも `.ssab`（アニメーション）／`.ssqb`（シーケンス）と参照テクスチャが出力されます。`libssruntime` が再生するのは `.ssab` です（[シーケンスはまだ再生されません](../sdk/limitations.md#sequences)）。パイプラインは [SDK コンセプト](../sdk/concepts.md)、ディスク上の詳細は [フォーマット仕様](../sdk/format-spec.md) を参照してください。
 
 変換は一方向です。`.ssab` は再生用の形式で、`.sspj` へ戻す経路はありません。編集は
 SpriteStudio のプロジェクト側で行い、変換し直してください。
